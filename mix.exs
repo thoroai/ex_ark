@@ -52,7 +52,7 @@ defmodule ExArk.MixProject do
       # Pinned: 0.6.3 redefines the built-in Inspect.Tuple implementation, which
       # makes `mix release` fail with "Duplicated modules" (and changes how every
       # tuple is inspected). Unpin once a release drops that override.
-      {:typedstruct, "0.6.2", runtime: false},
+      {:typedstruct, "== 0.6.3", runtime: false},
       {:jason, "~> 1.4"},
       {:ecto, "~> 3.13"},
       {:cldr_utils, "~> 2.0"},
