@@ -16,6 +16,6 @@
   "makeup_erlang": {:hex, :makeup_erlang, "1.1.0", "835f7e60792e08824cda445639555d7bf1bbbddb1b60b306e33cb6f6db24dc74", [:mix], [{:makeup, "~> 1.0", [hex: :makeup, repo: "hexpm", optional: false]}], "hexpm", "1cd6780fb1dd1a03979abaed0fe82712b0625118fd5257d3ebbf73f960c73c3c"},
   "nimble_parsec": {:hex, :nimble_parsec, "1.4.2", "8efba0122db06df95bfaa78f791344a89352ba04baedd3849593bfce4d0dc1c6", [:mix], [], "hexpm", "4b21398942dda052b403bbe1da991ccd03a053668d147d53fb8c4e0efe09c973"},
   "telemetry": {:hex, :telemetry, "1.4.3", "d0333fa869361e6833d6ff8e806ff4d8553fe1332fcce0af86c7381951a1dc2f", [:rebar3], [], "hexpm", "17a63581cf2e832a238287f5fe6811e8ca1f333249f1376ad653164a3c4770d4"},
-  "typedstruct": {:hex, :typedstruct, "0.5.4", "d1d33d58460a74f413e9c26d55e66fd633abd8ac0fb12639add9a11a60a0462a", [:make, :mix], [], "hexpm", "ffaef36d5dbaebdbf4ed07f7fb2ebd1037b2c1f757db6fb8e7bcbbfabbe608d8"},
+  "typedstruct": {:hex, :typedstruct, "0.6.3", "d2ed90b25aeb98dcb40215ec2ca48601f683d48e36074ac39a62f9a05a6bd1d0", [:mix], [], "hexpm", "d9e58c49efc6c6ab523be304f08f683b02c1434c97fcac15e30cb743c8a6941a"},
   "union_typespec": {:hex, :union_typespec, "0.0.4", "c8816e6af80b0463d5573258e7ee907a17e3b134364f94eb9a31fb574a974d6d", [:mix], [], "hexpm", "184a4e4085cc7a575bdc5cb27bf746bf32ef933a7c3ebd4c61e071d05d71142f"},
 }
