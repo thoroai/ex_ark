@@ -63,10 +63,10 @@ defmodule ExArk.Serdes do
     |> Types.add_type(schema)
   end
 
-  defp get_default_enum_value([] = _values), do: 0
-
+  # A value enum is read and written by name, and a field that is missing on the wire has the
+  # value 0. So the default is the name whose value is 0. An enum with no such name defaults to
+  # nil, which the binary writer encodes as 0.
   defp get_default_enum_value(values) do
-    [{_key, value} | _rest] = values
-    value
+    Enum.find_value(values || %{}, fn {key, value} -> if value == 0, do: key end)
   end
 end
